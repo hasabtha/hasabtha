@@ -1,4 +1,4 @@
-const CACHE = 'hasabtha-c88bd6ac21';
+const CACHE = 'hasabtha-be9c40c2fc';
 const ASSETS = [
   './index.html',
   './app.js',
