@@ -1,8 +1,8 @@
-const CACHE = 'hasabtha-04841cb198';
+const CACHE = 'hasabtha-5d451d0a17';
 const ASSETS = [
   './index.html',
-  './app.js',
-  './app.css',
+  './app.js?v=5d451d0a17',
+  './app.css?v=5d451d0a17',
   './fonts.css',
   './manifest.webmanifest',
   './icons/apple-touch-icon.png',
